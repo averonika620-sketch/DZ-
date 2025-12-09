@@ -1,0 +1,6 @@
+@font-face {
+    font-family: 'CoFo Gothic VF';
+    src: url('../fonts/CoFo\ Gothic\ VF\ Regular.ttf') format('truetype'), url('../fonts/AnyConv.com__CoFo\ Gothic\ VF\ Regular.woff') format('woff');
+    font-style: normal;
+    font-weight: 500;
+}
